@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MY FIRST PORTOVOLIO</title>
+  <title>MY FIRST PORTOFOLIO</title>
 
   <!-- css extern -->
   <link rel="stylesheet" href="css\style.css">
@@ -32,7 +32,7 @@
   <!-- MAIN -->
    <main>
     <!-- Welcome -->
-     <section class="h-[400px] bg-grey-500">
+     <section class="h-[350px] bg-grey-500">
       <h1 class="text-2xl font-bold"> Hi User, Welcome To Website Saya</h1>
         <p>
             ini adalah website latihan pertama saya
@@ -44,26 +44,60 @@
 
         </div>
      </section>
-    
     <hr/>
-    
     <!-- Our Headquarter -->
-     <section class="h-[400px] bg-grey-500">
-        <h1> Our Headquarter</h1>
-     
+     <section class="h-[200px] bg-grey-500 flex items-center justify-center">
+        <h1 class="text-2xl font-bold"> Our Headquarter</h1>
      </section>
      <hr/>
-    <!-- Message US -->
-    <section class="h-[400px] bg-[#4a33de]">
-      <h1> Massage Us</h1>
-    </section>
-    
-   </main>
 
+    <!-- Message US -->
+    <section class="h-[400px] bg-grey-500">
+    <div>
+      <h1 class="text-2xl font-bold px-[10px] m-[10px]"> Massage Us</h1>
+        <div class="grid grid-cols-2 gap-6">
+      
+          <!-- Form -->
+          <form id="messageForm" class="space-y-4">
+            <div class="flex items-center">
+              <label class="w-32 px-[10px] py-[10px]">Nama :</label>
+              <input type="text" id="nama" class="border rounded p-2 flex-1" placeholder="Nama" required>
+            </div>
+
+            <div class="flex items-center">
+              <label class="w-32 px-[10px] py-[10px]">Tanggal Lahir :</label>
+              <input type="date" id="tanggal" class="border rounded p-2 flex-1" required>
+            </div>
+
+            <div class="flex items-center">
+              <label class="w-32 px-[10px] py-[10px]">Jenis Kelamin :</label>
+              <div class="flex gap-4">
+              <label><input type="radio" name="gender" value="Laki - Laki" required> Laki-Laki</label>
+              <label><input type="radio" name="gender" value="Perempuan"> Perempuan</label>
+            </div>
+            </div>
+            <div class="flex items-start">
+              <label class="w-32 px-[10px] py-[10px]">Pesan :</label>
+              <textarea id="pesan" class="border rounded p-2 flex-1" placeholder="Pesan"></textarea>
+            </div>
+            <button type="submit" class="m-3 bg-gray-300 px-10 py-2 rounded hover:bg-gray-400">Submit</button>
+          </form>
+
+          <!-- Output -->
+          <div id="output" class="border p-4 rounded bg-gray-50">
+            <p class="text-sm text-gray-500">Data akan tampil di sini...</p>
+          </div>
+
+        </div>
+    </div>
+    </section>
+
+   </main>
   <!-- FOOTER -->
-   <footer>
-    <foo></foo>
-   </footer>
+   <footer class="bg-purple-800 text-white text-center p-4 mt-6">
+    <p>&copy; 2025 Afzn24 | All Rights Reserved</p>
+    <p class="text-sm mt-1">Dibuat dengan ❤️ menggunakan HTML, TailwindCSS, dan JavaScript</p>
+  </footer>
 
   <!-- js extern -->
    <script src="js\script.js"></script>
